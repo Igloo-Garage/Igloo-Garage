@@ -15,10 +15,10 @@
 ---
 
 ### 🔭 Projects in Focus
-- 🔍 **[Batch ImageRepair Tool](https://github.com/你的用户名/Batch-ImageRepair-Tool)**: A smart utility to identify and fix disc image extensions with CloneCD protection.
+- 🔍 **[Disc Image Format Detective](https://github.com/Igloo-Garage/Disc-Image-Format-Detective)**: A comprehensive toolkit to identify file signatures and batch repair disc image extensions. Optimized for NAS/SMB and CloneCD protection.
 - 🛡️ **Network Security Lab**: Designing secure VPN and DNS solutions for home-lab environments.
 - 💾 **Retro Preservation**: Automating the archival process for legacy storage media.
-......
+- ......
 ---
 
 ### 💬 Connect with me
