@@ -1,4 +1,4 @@
-# Hi, I'm Rex (二叔) | Infrastructure Specialist & Tooling Developer 👋
+# Hi, I'm Rex | Infrastructure Specialist & Solo Full-Stack Developer 👋
 
 > **"Bridging the gap between legacy hardware and modern software. I combine decades of infrastructure experience with modern DevSecOps tools to build reliable, automated solutions."**
 
