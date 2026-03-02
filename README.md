@@ -15,7 +15,7 @@
 ---
 
 ### 🔭 Projects in Focus
-#### 🤖 [YT-Smart-Assistant](https://github.com/Igloo-Garage/YT-Smart-Assistant) (New!)
+#### 🤖 [YT-Smart-Assistant](https://github.com/Igloo-Garage/YT-Smart-Assistant) 
 > **A full-stack media archiving solution built with Deno & TypeScript.**
 * **Tech**: Deno Runtime, TypeScript, FFmpeg, yt-dlp, Tampermonkey.
 * **Key Features**:
@@ -33,9 +33,14 @@
 
 
 ---
-### ⚡ What I'm working on
-* **Legacy Preservation**: Automating the archival process for 90s PC hardware drivers and software.
-* **Automation Logic**: solving complex async problems in local file system management.
+
+⚡ **What I'm working on**
+
+* High-Performance Tooling: Building a zero-latency, .NET 11 Native AOT desktop editor with O(1) string matching for automated Markdown formatting.
+
+* Media Automation: Engineering robust stream-sniffing and downloading backends using Deno to bypass complex DRM/Referer walls.
+  
+* ......
 
 ---
 ### 💬 Connect with me
