@@ -1,14 +1,14 @@
-# Hi, I'm Rex | Infrastructure Specialist & Solo Full-Stack Developer 👋
+# Hi, I'm Rex | Founder & CTO at REXABYTE SOFTWARE INC. 🇨🇦 👋
 
-> **"Bridging the gap between legacy hardware and modern software. I combine decades of infrastructure experience with modern DevSecOps tools to build reliable, automated solutions."**
+> **"Building MediaRestorer AI—next-gen neural video reconstruction. Bridging bare-metal performance (.NET 11 AOT + TensorRT) with hyper-scale cloud native architectures."**
 
 ---
 ### 🛠️ Tech Stack & Expertise
 
 | Category | Tools & Technologies |
 | :--- | :--- |
-| **Development** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Deno](https://img.shields.io/badge/-Deno-000000?style=flat&logo=deno&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) |
-| **Infrastructure** | ![Windows](https://img.shields.io/badge/-Windows-0078D6?style=flat&logo=windows&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) ![TrueNAS](https://img.shields.io/badge/-TrueNAS-0095D5?style=flat&logo=truenas&logoColor=white) ![Networking](https://img.shields.io/badge/-Networking-333333?style=flat&logo=wireshark&logoColor=white) |
+| **AI & Core Dev** | ![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=c-sharp&logoColor=white) ![.NET 11 AOT](https://img.shields.io/badge/-.NET_11_AOT-512BD4?style=flat&logo=.net&logoColor=white) ![NVIDIA TensorRT](https://img.shields.io/badge/-NVIDIA_TensorRT-76B900?style=flat&logo=nvidia&logoColor=white) ![ONNX Runtime](https://img.shields.io/badge/-ONNX_Runtime-005A9C?style=flat&logo=onnx&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Deno](https://img.shields.io/badge/-Deno-000000?style=flat&logo=deno&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) |
+| **Infrastructure** | ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white) ![Windows](https://img.shields.io/badge/-Windows-0078D6?style=flat&logo=windows&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) ![TrueNAS](https://img.shields.io/badge/-TrueNAS-0095D5?style=flat&logo=truenas&logoColor=white) ![Networking](https://img.shields.io/badge/-Networking-333333?style=flat&logo=wireshark&logoColor=white) |
 | **Automation** | ![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?style=flat&logo=powershell&logoColor=white) ![FFmpeg](https://img.shields.io/badge/-FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white) ![Batch](https://img.shields.io/badge/-Batch-4D4D4D?style=flat&logo=gnubash&logoColor=white) |
 | **Retro Tech** | ![MacOS](https://img.shields.io/badge/-Classic_MacOS-000000?style=flat&logo=apple&logoColor=white) ![Hardware](https://img.shields.io/badge/-Retro_Hardware-E91E63?style=flat&logo=retroarch&logoColor=white) |
 
