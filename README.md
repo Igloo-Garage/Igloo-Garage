@@ -1,4 +1,4 @@
-# Hi, I'm Rex | Founder & CTO at REXABYTE SOFTWARE INC. 🇨🇦 👋
+# Hi, I'm Rex | from REXABYTE SOFTWARE INC. 🇨🇦 👋
 
 > **"Building MediaRestorer AI—next-gen neural video reconstruction. Bridging bare-metal performance (.NET 11 AOT + TensorRT) with hyper-scale cloud native architectures."**
 
@@ -15,30 +15,54 @@
 ---
 
 ### 🔭 Projects in Focus
-#### 🤖 [YT-Smart-Assistant](https://github.com/Igloo-Garage/YT-Smart-Assistant) 
-> **A full-stack media archiving solution built with Deno & TypeScript.**
-* **Tech**: Deno Runtime, TypeScript, FFmpeg, yt-dlp, Tampermonkey.
-* **Key Features**:
-    * **Smart Muxing**: Custom async logic to handle subtitle timestamp repair and clean stream mapping (video/audio/subs).
-    * **Race Condition Handling**: Robust file system locking mechanisms to prevent "ghost file" errors during high-concurrency downloads.
-    * **Mobile Remote**: WebSocket-based remote control allowing Android devices to trigger server-side downloads.
-
-#### 🔍 [Disc Image Format Detective](https://github.com/Igloo-Garage/Disc-Image-Format-Detective)
-> **A PowerShell toolkit for digital preservation.**
-* **Tech**: PowerShell, Hex Signature Analysis.
-* **Key Features**: Identifies file signatures and batch repairs disc image extensions. Optimized for NAS/SMB environments and CloneCD protection schemes.
-
-#### 🛡️ Network Security Lab
-* Designing secure VPN and DNS solutions for home-lab environments using TrueNAS and custom routing protocols.
-
+## 🚀 Featured Projects
+*(Portfolio & Systems R&D featured on [rexsprolab.com](https://rexsprolab.com/))*
 
 ---
 
-⚡ **What I'm working on**
+### 🤖 1. MediaRestorer AI | Enterprise Media Restoration Platform
+> High-performance AI media restoration system engineered for automated artifact reduction, neural upscaling, and localized compute clustering.
 
-* High-Performance Tooling: Building a zero-latency, .NET 11 Native AOT desktop editor with O(1) string matching for automated Markdown formatting.
+* **Tech Stack:** PyTorch, Multi-GPU Acceleration, Distributed Inference, Media Pipelines
+* **Localized GPU Compute:** Custom inference engine optimized for local multi-GPU acceleration clusters, delivering zero-latency enterprise media restoration without cloud reliance.
+* **Automated Enhancement Pipeline:** End-to-end Neural Network processing pipeline designed for batch video/image upscaling, frame interpolation, and artifact removal.
 
-* Media Automation: Engineering robust stream-sniffing and downloading backends using Deno to bypass complex DRM/Referer walls.
+---
+
+### 📺 2. YT-Smart-Assistant | High-Concurrency Media Pipeline
+> Full-stack media archiving solution built for high-throughput stream extraction, sub-second demuxing, and cross-device remote IPC.
+
+* **Tech Stack:** Deno Runtime, TypeScript, WebSockets, FFmpeg, Async Concurrency
+* **Stream Synchronization:** Custom async pipeline performing real-time subtitle timestamp repair, dynamic stream re-mapping, and zero-loss multiplexing.
+* **Concurrency Safeguards:** Robust state-machine and file-system locking architecture preventing "ghost file" race conditions under heavy parallel streams.
+* **Remote IPC Signaling:** Low-latency WebSocket protocol enabling mobile edge devices to trigger and monitor server-side download jobs.
+
+---
+
+### ⚡ 3. SacdForge | High-Performance .NET 11 Native Systems
+> Zero-allocation desktop processing engine compiled with .NET 11 Native AOT for instantaneous startup and maximum execution throughput.
+
+* **Tech Stack:** C#, .NET 11, Native AOT, Algorithmic Optimization
+* **Zero-Allocation Boot:** Compiled via .NET 11 Native AOT for sub-10ms cold startup times and ultra-low RAM overhead.
+* **High-Throughput Matching Engine:** Custom $O(1)$ string and binary pattern matching algorithms engineered for real-time structural parsing and media formatting.
+
+---
+
+### 🖼️ 4. MyWall v2 | Cross-Platform Local Media Manager
+> Next-generation desktop media manager and scrapers built on Tauri v2 and Rust for lightweight, native performance.
+
+* **Tech Stack:** Tauri v2, Rust, TypeScript, Desktop Systems Architecture
+* **Native Rust Core:** Multi-threaded asynchronous Rust backend ensuring high-speed local file indexing, metadata parsing, and cache management.
+* **Resilient Scraper Engine:** High-performance async web scraper pipeline designed for structured media metadata extraction and dynamic organizing.
+
+---
+
+### 🛡️ 5. ShadowLink | Protocol Reverse Engineering & Stream Engine
+> Advanced stream-sniffing backend and browser extension designed for resilient protocol analysis and dynamic extraction.
+
+* **Tech Stack:** Deno, TypeScript, Chrome Extension API (MV3), Network Protocol Analysis
+* **Protocol Bypass Architecture:** Stream-sniffing backend built to dynamically inspect, extract, and bypass complex DRM protection, anti-bot Referer walls, and token-gated CDN endpoints.
+* **Decoupled Architecture:** Asynchronous communication bridge connecting client-side browser extensions with Deno edge runtime environments.
   
 * ......
 
