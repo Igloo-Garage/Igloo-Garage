@@ -16,7 +16,7 @@
 
 ### 🔭 Projects in Focus
 ## 🚀 Featured Projects
-*(Portfolio & Systems R&D featured on [rexsprolab.com](https://rexsprolab.com/))*
+*(Portfolio & Systems R&D featured on [www.rexsprolab.com](https://www.rexsprolab.com/))*
 
 ---
 
